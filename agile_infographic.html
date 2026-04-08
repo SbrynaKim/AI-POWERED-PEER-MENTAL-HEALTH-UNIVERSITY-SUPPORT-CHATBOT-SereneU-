@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agile Methodology Infographic</title>
+    <!-- Using Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Using FontAwesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #eef2f6;
+            /* Soft professional background */
+            /* Force the content to stay on a single screen without scrolling */
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 1rem;
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 1280px;
+            /* Perfect width for a 16:9 slide screenshot */
+            background: white;
+            padding: 2.5rem;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            /* Soft drop shadow */
+        }
+
+        .phase-card {
+            background: #fdfdfd;
+            border: 1px solid #f1f5f9;
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border-top: 6px solid;
+            transition: transform 0.2s;
+            height: 100%;
+        }
+
+        /* Top Border Colors for each phase based on previous design */
+        .color-plan {
+            border-color: #3b82f6;
+        }
+
+        /* blue */
+        .color-design {
+            border-color: #a855f7;
+        }
+
+        /* purple */
+        .color-develop {
+            border-color: #0ea5e9;
+        }
+
+        /* light blue */
+        .color-test {
+            border-color: #f43f5e;
+        }
+
+        /* rose */
+        .color-deploy {
+            border-color: #f97316;
+        }
+
+        /* orange */
+        .color-review {
+            border-color: #14b8a6;
+        }
+
+        /* teal */
+
+        /* Icon Circle Background Colors */
+        .bg-plan {
+            background-color: #3b82f6;
+        }
+
+        .bg-design {
+            background-color: #a855f7;
+        }
+
+        .bg-develop {
+            background-color: #0ea5e9;
+        }
+
+        .bg-test {
+            background-color: #f43f5e;
+        }
+
+        .bg-deploy {
+            background-color: #f97316;
+        }
+
+        .bg-review {
+            background-color: #14b8a6;
+        }
+
+        /* Text colors for numbers/icons */
+        .text-plan {
+            color: #3b82f6;
+        }
+
+        .text-design {
+            color: #a855f7;
+        }
+
+        .text-develop {
+            color: #0ea5e9;
+        }
+
+        .text-test {
+            color: #f43f5e;
+        }
+
+        .text-deploy {
+            color: #f97316;
+        }
+
+        .text-review {
+            color: #14b8a6;
+        }
+
+        .icon-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            color: white;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .custom-bullet {
+            font-size: 0.9rem;
+            color: #475569;
+            margin-bottom: 0.6rem;
+            line-height: 1.4;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .custom-bullet i {
+            margin-top: 0.3rem;
+            margin-right: 0.6rem;
+            font-size: 0.65rem;
+            opacity: 0.8;
+        }
+
+        /* Fancy faint line connecting the top and bottom rows vertically or horizontally */
+        .connecting-line {
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            height: 4px;
+            background: #e2e8f0;
+            z-index: 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main-container relative">
+        <!-- Title Section -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-800 tracking-tight">
+                Phase In Agile Methodology
+            </h1>
+        </header>
+
+        <!-- Container for Grid - with horizontal line running through middle -->
+        <div class="relative py-2">
+            <!-- Hidden connecting line behind the cards (only visible on big screens) -->
+            <div class="hidden lg:block connecting-line"></div>
+
+            <!-- Grid Layout: 3 Columns, 2 Rows. Perfect for 1 Screen! -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
+
+                <!-- 1. Plan -->
+                <div class="phase-card color-plan">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="icon-circle bg-plan"><i class="fas fa-bullseye"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800"><span class="text-plan mr-1">1.</span> Plan</h3>
+                    </div>
+                    <div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-plan"></i><span>Identify student
+                                emotional needs & support requirements</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-plan"></i><span>Conduct
+                                stakeholder discussion (students, counselor)</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-plan"></i><span>Define goals &
+                                features (mood tracking, login, content)</span></div>
+                    </div>
+                </div>
+
+                <!-- 2. Design -->
+                <div class="phase-card color-design">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="icon-circle bg-design"><i class="fas fa-pen-ruler"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800"><span class="text-design mr-1">2.</span> Design
+                        </h3>
+                    </div>
+                    <div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-design"></i><span>Plan user
+                                interface with student-friendly layout</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-design"></i><span>Design
+                                wireframes and physical layouts</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-design"></i><span>Create backend
+                                database, charts & ERD flowcharts</span></div>
+                    </div>
+                </div>
+
+                <!-- 3. Develop -->
+                <div class="phase-card color-develop">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="icon-circle bg-develop"><i class="fas fa-code"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800"><span class="text-develop mr-1">3.</span> Develop
+                        </h3>
+                    </div>
+                    <div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-develop"></i><span>Build front-end
+                                using HTML, CSS, JavaScript</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-develop"></i><span>Develop
+                                back-end logic with PHP and MySQL</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-develop"></i><span>Integrate
+                                interactive features (emoji check-in, admin)</span></div>
+                    </div>
+                </div>
+
+                <!-- 4. Test -->
+                <div class="phase-card color-test">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="icon-circle bg-test"><i class="fas fa-microscope text-white"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800"><span class="text-test mr-1">4.</span> Test</h3>
+                    </div>
+                    <div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-test"></i><span>Perform unit
+                                testing for mood tracker & quizzes</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-test"></i><span>Validate login
+                                security and feedback generation</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-test"></i><span>Fix system bugs
+                                based on user tests & lecturer guidance</span></div>
+                    </div>
+                </div>
+
+                <!-- 5. Deploy -->
+                <div class="phase-card color-deploy">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="icon-circle bg-deploy"><i class="fas fa-rocket"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800"><span class="text-deploy mr-1">5.</span> Deploy
+                        </h3>
+                    </div>
+                    <div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-deploy"></i><span>Set up localhost
+                                (XAMPP) environment</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-deploy"></i><span>Prepare
+                                documentation detailing system usability</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-deploy"></i><span>Ensure the
+                                application is ready for real-time deployment</span></div>
+                    </div>
+                </div>
+
+                <!-- 6. Review -->
+                <div class="phase-card color-review">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="icon-circle bg-review"><i class="fas fa-chart-line text-white"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800"><span class="text-review mr-1">6.</span> Review
+                        </h3>
+                    </div>
+                    <div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-review"></i><span>Gather
+                                comprehensive feedback from test users</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-review"></i><span>Refine User
+                                Interface and improve response accuracy</span></div>
+                        <div class="custom-bullet"><i class="fas fa-check-circle text-review"></i><span>Evaluate peak
+                                system performance and engagement</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

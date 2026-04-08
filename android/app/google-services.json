@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84310654035",
+    "project_id": "sereneuapps",
+    "storage_bucket": "sereneuapps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84310654035:android:e4140babe7fd0fa9d89aa6",
+        "android_client_info": {
+          "package_name": "com.example.uptm_student_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGl337gHKIN4DIh-TneeykbG8M4XyOY5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

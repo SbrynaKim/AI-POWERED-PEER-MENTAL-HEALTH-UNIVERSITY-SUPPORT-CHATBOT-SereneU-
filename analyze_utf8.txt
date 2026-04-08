@@ -1,0 +1,124 @@
+﻿Analyzing uptm_student_mobile...
+
+warning - lib\screens\chat_screen.dart:3:8 - Unused import: 'package:firebase_auth/firebase_auth.dart'. Try removing the import directive. - unused_import
+warning - lib\screens\crisis_plan_screen.dart:21:8 - The value of the field '_isSaving' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\screens\edit_profile_screen.dart:5:8 - Unused import: 'package:file_picker/file_picker.dart'. Try removing the import directive. - unused_import
+warning - lib\screens\edit_profile_screen.dart:218:31 - Unnecessary cast. Try removing the cast. - unnecessary_cast
+warning - lib\screens\edit_profile_screen.dart:309:10 - The declaration '_buildGlassInput' isn't referenced. Try removing the declaration of '_buildGlassInput'. - unused_element
+warning - lib\services\database_service.dart:12:25 - The value of the field '_storage' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\services\database_service.dart:52:22 - Unnecessary cast. Try removing the cast. - unnecessary_cast
+warning - lib\services\database_service.dart:630:22 - Unnecessary cast. Try removing the cast. - unnecessary_cast
+   info - lib\screens\chat_screen.dart:86:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\screens\chat_screen.dart:239:49 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\chat_screen.dart:245:51 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\chat_screen.dart:378:41 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\chat_screen.dart:389:58 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\crisis_plan_screen.dart:178:45 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\dashboard_screen.dart:156:66 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\dashboard_screen.dart:296:45 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\dashboard_screen.dart:298:79 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\dashboard_screen.dart:319:58 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\dashboard_screen.dart:326:44 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\edit_profile_screen.dart:163:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\edit_profile_screen.dart:220:78 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\edit_profile_screen.dart:286:48 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\edit_profile_screen.dart:292:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\login_screen.dart:139:68 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\login_screen.dart:143:68 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\login_screen.dart:164:68 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\login_screen.dart:168:68 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\mood_tracking_screen.dart:117:56 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\mood_tracking_screen.dart:123:46 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\mood_tracking_screen.dart:156:58 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\mood_tracking_screen.dart:348:48 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\mood_tracking_screen.dart:356:28 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\onboarding_screen.dart:70:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\onboarding_screen.dart:76:50 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\onboarding_screen.dart:114:52 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\onboarding_screen.dart:116:71 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\profile_screen.dart:64:58 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\profile_screen.dart:87:50 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\profile_screen.dart:174:31 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\profile_screen.dart:195:26 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\profile_screen.dart:214:42 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\register_screen.dart:261:54 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\register_screen.dart:265:54 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\self_care_screen.dart:94:50 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\self_care_screen.dart:164:66 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\settings_screen.dart:167:48 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:150:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:480:80 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:484:84 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:538:74 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:540:52 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:552:50 - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext. - use_build_context_synchronously
+   info - lib\screens\web\counselor_dashboard.dart:570:74 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:572:52 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:581:53 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:583:72 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:601:71 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:642:50 - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext. - use_build_context_synchronously
+   info - lib\screens\web\counselor_dashboard.dart:672:60 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:684:53 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:700:7 - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:745:49 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:813:112 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:900:94 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:908:58 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:943:92 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:949:52 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:980:22 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1013:30 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1074:27 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\screens\web\counselor_dashboard.dart:1089:56 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1131:66 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1131:106 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1259:56 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1269:47 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1452:75 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1467:43 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1479:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\counselor_dashboard.dart:1552:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\screens\web\counselor_dashboard.dart:1616:33 - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext. - use_build_context_synchronously
+   info - lib\screens\web\counselor_dashboard.dart:1617:40 - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext. - use_build_context_synchronously
+   info - lib\screens\web\counselor_dashboard.dart:1623:40 - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext. - use_build_context_synchronously
+   info - lib\screens\web\login_web_screen.dart:175:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\screens\web\register_web_screen.dart:172:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\services\database_service.dart:75:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:142:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:249:11 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:269:9 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:284:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:304:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:394:13 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:417:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:458:13 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:460:13 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\database_service.dart:465:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\services\nlp_service.dart:73:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\widgets\glass_container.dart:38:55 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\widgets\glass_container.dart:41:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\widgets\glass_container.dart:45:39 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - test_2.0.dart:12:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_2.0.dart:14:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_2.0.dart:16:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_api.dart:12:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_api.dart:14:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_api.dart:16:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_api.dart:19:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_api.dart:26:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_api.dart:28:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_flash_latest.dart:12:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_flash_latest.dart:14:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_flash_latest.dart:16:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_flash_v1beta.dart:12:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_flash_v1beta.dart:14:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_flash_v1beta.dart:16:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_lite.dart:12:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_lite.dart:14:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - test_lite.dart:16:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - verify_fix.dart:12:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - verify_fix.dart:14:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - verify_fix.dart:16:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+
+120 issues found.
